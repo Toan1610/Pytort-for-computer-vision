@@ -1,0 +1,16 @@
+1. Define goals
+2. Organize resources.
+3. Coordinate people
+4. Schedule project
+5. Get data
+6. Clean data
+7. Explore data
+8. Refine data
+9. Create model
+10. Validate model
+11. Evaluate model.
+12. Refine model
+13. Present model
+14. Deploy model 
+15. Revisit model 
+16. Archive assets
